@@ -61,6 +61,6 @@ int main(void) {
     for (int i = 0; i < n; i++) printf("%d ", data[i]);
 
     printf("\nWaktu eksekusi        : %.6f ms\n", waktu);
-    printf("Memori tambahan       : %zu bytes (%.2f KB)\n", auxMem, auxMem / 1024.0);
+    printf("Memori                : %zu bytes (%.2f KB)\n", auxMem, auxMem / 1024.0);
     return 0;
 }
