@@ -32,3 +32,36 @@ int main(void) {
     printf("\nWaktu eksekusi: %.6f ms\n", waktu);
     return 0;
 }
+Bubble Sort
+#include <stdio.h>
+#include <time.h>
+
+int main(){
+     int data [] = {47, 11, 25, 71, 100, 52, 5, 64, 95, 89};
+     int n = 10;   
+     clock_t start, end;
+     double waktu_eksekusi;
+     printf("===Bubble Sort===\n");
+     printf("Data sebelum diurutkan: ");
+     for(int i = 0; i < n; i++) {
+         printf("%d ", data[i]);
+     } 
+     start = clock();
+     for (int i = 0; i < n-1; i++) {
+         for(int j = 0; j < n-i-1; j++) {
+             if(data[j] > data[j+1]) {
+                 int temp = data[j];
+                 data[j] = data[j+1];
+                 data[j+1] = temp;
+             }
+         }
+     }
+     end = clock();
+     waktu_eksekusi = ((double)(end - start) / CLOCKS_PER_SEC)*1000.0;
+     printf("\nData setelah diurutkan: ");
+     for(int i = 0; i < n; i++) {
+            printf("%d ", data[i]);
+     }
+     printf("\nWaktu eksekusi: %.2f ms\n", waktu_eksekusi);
+     return 0;
+}
